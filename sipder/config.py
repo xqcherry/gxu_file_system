@@ -14,7 +14,6 @@ if not USERNAME or not PASSWORD:
 # 基础路径
 DOMAIN = "https://wjxt.gxu.edu.cn"
 BASE_URL = f"{DOMAIN}/Wjxt_UI/"
-LOGIN_URL = f"{DOMAIN}/login.aspx"
 
 # 请求头
 HEADERS = {
