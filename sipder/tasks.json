@@ -1,0 +1,382 @@
+{
+    "13": {
+        "name": "党委文件",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=13&type=0&tn=%B5%B3%CE%AF%CE%C4%BC%FE"
+    },
+    "11": {
+        "name": "行政文件",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=11&type=0&tn=%D0%D0%D5%FE%CE%C4%BC%FE"
+    },
+    "10": {
+        "name": "党办校办（督查办、法务办）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=10&type=0&tn=%B5%B3%B0%EC%D0%A3%B0%EC%A3%A8%B6%BD%B2%E9%B0%EC%A1%A2%B7%A8%CE%F1%B0%EC%A3%A9"
+    },
+    "193": {
+        "name": "法治与法务办公室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=193&type=0&tn=%B7%A8%D6%CE%D3%EB%B7%A8%CE%F1%B0%EC%B9%AB%CA%D2"
+    },
+    "14": {
+        "name": "驻校纪检监察组、校纪委",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=14&type=0&tn=%D7%A4%D0%A3%BC%CD%BC%EC%BC%E0%B2%EC%D7%E9%A1%A2%D0%A3%BC%CD%CE%AF"
+    },
+    "18": {
+        "name": "组织部（党校）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=18&type=0&tn=%D7%E9%D6%AF%B2%BF%A3%A8%B5%B3%D0%A3%A3%A9"
+    },
+    "15": {
+        "name": "宣传部",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=15&type=0&tn=%D0%FB%B4%AB%B2%BF"
+    },
+    "92": {
+        "name": "新闻信息中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=92&type=0&tn=%D0%C2%CE%C5%D0%C5%CF%A2%D6%D0%D0%C4"
+    },
+    "157": {
+        "name": "党委研究生工作部",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=157&type=0&tn=%B5%B3%CE%AF%D1%D0%BE%BF%C9%FA%B9%A4%D7%F7%B2%BF"
+    },
+    "16": {
+        "name": "学工部（处）、武装部（就业中心）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=16&type=0&tn=%D1%A7%B9%A4%B2%BF%A3%A8%B4%A6%A3%A9%A1%A2%CE%E4%D7%B0%B2%BF%A3%A8%BE%CD%D2%B5%D6%D0%D0%C4%A3%A9"
+    },
+    "31": {
+        "name": "学生资助管理中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=31&type=0&tn=%D1%A7%C9%FA%D7%CA%D6%FA%B9%DC%C0%ED%D6%D0%D0%C4"
+    },
+    "33": {
+        "name": "武装部",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=33&type=0&tn=%CE%E4%D7%B0%B2%BF"
+    },
+    "17": {
+        "name": "保卫处（综治办）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=17&type=0&tn=%B1%A3%CE%C0%B4%A6%A3%A8%D7%DB%D6%CE%B0%EC%A3%A9"
+    },
+    "90": {
+        "name": "校团委",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=90&type=0&tn=%D0%A3%CD%C5%CE%AF"
+    },
+    "19": {
+        "name": "校工会（校医院）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=19&type=0&tn=%D0%A3%B9%A4%BB%E1%A3%A8%D0%A3%D2%BD%D4%BA%A3%A9"
+    },
+    "20": {
+        "name": "计划生育委员会办公室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=20&type=0&tn=%BC%C6%BB%AE%C9%FA%D3%FD%CE%AF%D4%B1%BB%E1%B0%EC%B9%AB%CA%D2"
+    },
+    "40": {
+        "name": "社区办公室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=40&type=0&tn=%C9%E7%C7%F8%B0%EC%B9%AB%CA%D2"
+    },
+    "21": {
+        "name": "教工部、人资处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=21&type=0&tn=%BD%CC%B9%A4%B2%BF%A1%A2%C8%CB%D7%CA%B4%A6"
+    },
+    "26": {
+        "name": "发规处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=26&type=0&tn=%B7%A2%B9%E6%B4%A6"
+    },
+    "27": {
+        "name": "对口支援工作办公室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=27&type=0&tn=%B6%D4%BF%DA%D6%A7%D4%AE%B9%A4%D7%F7%B0%EC%B9%AB%CA%D2"
+    },
+    "5": {
+        "name": "211工程办公室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=5&type=0&tn=211%B9%A4%B3%CC%B0%EC%B9%AB%CA%D2"
+    },
+    "187": {
+        "name": "科研院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=187&type=0&tn=%BF%C6%D1%D0%D4%BA"
+    },
+    "22": {
+        "name": "教务处（教师发展中心）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=22&type=0&tn=%BD%CC%CE%F1%B4%A6%A3%A8%BD%CC%CA%A6%B7%A2%D5%B9%D6%D0%D0%C4%A3%A9"
+    },
+    "23": {
+        "name": "科技处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=23&type=0&tn=%BF%C6%BC%BC%B4%A6"
+    },
+    "98": {
+        "name": "社会科学处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=98&type=0&tn=%C9%E7%BB%E1%BF%C6%D1%A7%B4%A6"
+    },
+    "24": {
+        "name": "研究生院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=24&type=0&tn=%D1%D0%BE%BF%C9%FA%D4%BA"
+    },
+    "29": {
+        "name": "财务处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=29&type=0&tn=%B2%C6%CE%F1%B4%A6"
+    },
+    "124": {
+        "name": "审计处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=124&type=0&tn=%C9%F3%BC%C6%B4%A6"
+    },
+    "32": {
+        "name": "招生就业指导中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=32&type=0&tn=%D5%D0%C9%FA%BE%CD%D2%B5%D6%B8%B5%BC%D6%D0%D0%C4"
+    },
+    "25": {
+        "name": "国合处（留服中心、港澳台办）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=25&type=0&tn=%B9%FA%BA%CF%B4%A6%A3%A8%C1%F4%B7%FE%D6%D0%D0%C4%A1%A2%B8%DB%B0%C4%CC%A8%B0%EC%A3%A9"
+    },
+    "30": {
+        "name": "国实处（招采中心）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=30&type=0&tn=%B9%FA%CA%B5%B4%A6%A3%A8%D5%D0%B2%C9%D6%D0%D0%C4%A3%A9"
+    },
+    "37": {
+        "name": "后勤基建处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=37&type=0&tn=%BA%F3%C7%DA%BB%F9%BD%A8%B4%A6"
+    },
+    "152": {
+        "name": "校地合作处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=152&type=0&tn=%D0%A3%B5%D8%BA%CF%D7%F7%B4%A6"
+    },
+    "94": {
+        "name": "基本建设管理处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=94&type=0&tn=%BB%F9%B1%BE%BD%A8%C9%E8%B9%DC%C0%ED%B4%A6"
+    },
+    "36": {
+        "name": "离退处",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=36&type=0&tn=%C0%EB%CD%CB%B4%A6"
+    },
+    "91": {
+        "name": "关心下一代工作委员会办公室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=91&type=0&tn=%B9%D8%D0%C4%CF%C2%D2%BB%B4%FA%B9%A4%D7%F7%CE%AF%D4%B1%BB%E1%B0%EC%B9%AB%CA%D2"
+    },
+    "190": {
+        "name": "质评中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=190&type=0&tn=%D6%CA%C6%C0%D6%D0%D0%C4"
+    },
+    "39": {
+        "name": "校友办",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=39&type=0&tn=%D0%A3%D3%D1%B0%EC"
+    },
+    "96": {
+        "name": "校庆办",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=96&type=0&tn=%D0%A3%C7%EC%B0%EC"
+    },
+    "201": {
+        "name": "新校区建设办公室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=201&type=0&tn=%D0%C2%D0%A3%C7%F8%BD%A8%C9%E8%B0%EC%B9%AB%CA%D2"
+    },
+    "41": {
+        "name": "机械学院（实训中心）",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=41&type=0&tn=%BB%FA%D0%B5%D1%A7%D4%BA%A3%A8%CA%B5%D1%B5%D6%D0%D0%C4%A3%A9"
+    },
+    "42": {
+        "name": "电气学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=42&type=0&tn=%B5%E7%C6%F8%D1%A7%D4%BA"
+    },
+    "43": {
+        "name": "土建学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=43&type=0&tn=%CD%C1%BD%A8%D1%A7%D4%BA"
+    },
+    "44": {
+        "name": "化工学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=44&type=0&tn=%BB%AF%B9%A4%D1%A7%D4%BA"
+    },
+    "66": {
+        "name": "环境学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=66&type=0&tn=%BB%B7%BE%B3%D1%A7%D4%BA"
+    },
+    "45": {
+        "name": "资环材学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=45&type=0&tn=%D7%CA%BB%B7%B2%C4%D1%A7%D4%BA"
+    },
+    "46": {
+        "name": "轻工学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=46&type=0&tn=%C7%E1%B9%A4%D1%A7%D4%BA"
+    },
+    "47": {
+        "name": "计电学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=47&type=0&tn=%BC%C6%B5%E7%D1%A7%D4%BA"
+    },
+    "123": {
+        "name": "海洋学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=123&type=0&tn=%BA%A3%D1%F3%D1%A7%D4%BA"
+    },
+    "48": {
+        "name": "生科学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=48&type=0&tn=%C9%FA%BF%C6%D1%A7%D4%BA"
+    },
+    "49": {
+        "name": "农学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=49&type=0&tn=%C5%A9%D1%A7%D4%BA"
+    },
+    "51": {
+        "name": "动科学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=51&type=0&tn=%B6%AF%BF%C6%D1%A7%D4%BA"
+    },
+    "50": {
+        "name": "林学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=50&type=0&tn=%C1%D6%D1%A7%D4%BA"
+    },
+    "52": {
+        "name": "数学学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=52&type=0&tn=%CA%FD%D1%A7%D1%A7%D4%BA"
+    },
+    "53": {
+        "name": "物理学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=53&type=0&tn=%CE%EF%C0%ED%D1%A7%D4%BA"
+    },
+    "54": {
+        "name": "文学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=54&type=0&tn=%CE%C4%D1%A7%D4%BA"
+    },
+    "55": {
+        "name": "新闻学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=55&type=0&tn=%D0%C2%CE%C5%D1%A7%D4%BA"
+    },
+    "56": {
+        "name": "外国语学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=56&type=0&tn=%CD%E2%B9%FA%D3%EF%D1%A7%D4%BA"
+    },
+    "65": {
+        "name": "艺术学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=65&type=0&tn=%D2%D5%CA%F5%D1%A7%D4%BA"
+    },
+    "57": {
+        "name": "公管学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=57&type=0&tn=%B9%AB%B9%DC%D1%A7%D4%BA"
+    },
+    "58": {
+        "name": "工商学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=58&type=0&tn=%B9%A4%C9%CC%D1%A7%D4%BA"
+    },
+    "59": {
+        "name": "法学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=59&type=0&tn=%B7%A8%D1%A7%D4%BA"
+    },
+    "63": {
+        "name": "马院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=63&type=0&tn=%C2%ED%D4%BA"
+    },
+    "70": {
+        "name": "体育学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=70&type=0&tn=%CC%E5%D3%FD%D1%A7%D4%BA"
+    },
+    "154": {
+        "name": "医学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=154&type=0&tn=%D2%BD%D1%A7%D4%BA"
+    },
+    "89": {
+        "name": "继教院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=89&type=0&tn=%BC%CC%BD%CC%D4%BA"
+    },
+    "177": {
+        "name": "经济学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=177&type=0&tn=%BE%AD%BC%C3%D1%A7%D4%BA"
+    },
+    "67": {
+        "name": "材料科学与工程学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=67&type=0&tn=%B2%C4%C1%CF%BF%C6%D1%A7%D3%EB%B9%A4%B3%CC%D1%A7%D4%BA"
+    },
+    "68": {
+        "name": "国防教育学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=68&type=0&tn=%B9%FA%B7%C0%BD%CC%D3%FD%D1%A7%D4%BA"
+    },
+    "106": {
+        "name": "国际学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=106&type=0&tn=%B9%FA%BC%CA%D1%A7%D4%BA"
+    },
+    "69": {
+        "name": "行健文理学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=69&type=0&tn=%D0%D0%BD%A1%CE%C4%C0%ED%D1%A7%D4%BA"
+    },
+    "158": {
+        "name": "君武文化研究院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=158&type=0&tn=%BE%FD%CE%E4%CE%C4%BB%AF%D1%D0%BE%BF%D4%BA"
+    },
+    "153": {
+        "name": "东盟研究院/创发院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=153&type=0&tn=%B6%AB%C3%CB%D1%D0%BE%BF%D4%BA/%B4%B4%B7%A2%D4%BA"
+    },
+    "196": {
+        "name": "人工智能学院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=196&type=0&tn=%C8%CB%B9%A4%D6%C7%C4%DC%D1%A7%D4%BA"
+    },
+    "74": {
+        "name": "亚热带国重室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=74&type=0&tn=%D1%C7%C8%C8%B4%F8%B9%FA%D6%D8%CA%D2"
+    },
+    "75": {
+        "name": "东盟学院、中国—东盟研究院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=75&type=0&tn=%B6%AB%C3%CB%D1%A7%D4%BA%A1%A2%D6%D0%B9%FA%A1%AA%B6%AB%C3%CB%D1%D0%BE%BF%D4%BA"
+    },
+    "129": {
+        "name": "新农村发展研究院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=129&type=0&tn=%D0%C2%C5%A9%B4%E5%B7%A2%D5%B9%D1%D0%BE%BF%D4%BA"
+    },
+    "191": {
+        "name": "省部共建国重室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=191&type=0&tn=%CA%A1%B2%BF%B9%B2%BD%A8%B9%FA%D6%D8%CA%D2"
+    },
+    "76": {
+        "name": "糖业工程技术研究中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=76&type=0&tn=%CC%C7%D2%B5%B9%A4%B3%CC%BC%BC%CA%F5%D1%D0%BE%BF%D6%D0%D0%C4"
+    },
+    "138": {
+        "name": "可再生能源材料协同创新研究中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=138&type=0&tn=%BF%C9%D4%D9%C9%FA%C4%DC%D4%B4%B2%C4%C1%CF%D0%AD%CD%AC%B4%B4%D0%C2%D1%D0%BE%BF%D6%D0%D0%C4"
+    },
+    "170": {
+        "name": "脑与智能研究中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=170&type=0&tn=%C4%D4%D3%EB%D6%C7%C4%DC%D1%D0%BE%BF%D6%D0%D0%C4"
+    },
+    "149": {
+        "name": "广西碳酸钙产业化工程院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=149&type=0&tn=%B9%E3%CE%F7%CC%BC%CB%E1%B8%C6%B2%FA%D2%B5%BB%AF%B9%A4%B3%CC%D4%BA"
+    },
+    "28": {
+        "name": "高等教育研究所",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=28&type=0&tn=%B8%DF%B5%C8%BD%CC%D3%FD%D1%D0%BE%BF%CB%F9"
+    },
+    "176": {
+        "name": "技术成果转化研究院",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=176&type=0&tn=%BC%BC%CA%F5%B3%C9%B9%FB%D7%AA%BB%AF%D1%D0%BE%BF%D4%BA"
+    },
+    "72": {
+        "name": "图书馆",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=72&type=0&tn=%CD%BC%CA%E9%B9%DD"
+    },
+    "73": {
+        "name": "信息网络中心、网络安全与信息化办公室",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=73&type=0&tn=%D0%C5%CF%A2%CD%F8%C2%E7%D6%D0%D0%C4%A1%A2%CD%F8%C2%E7%B0%B2%C8%AB%D3%EB%D0%C5%CF%A2%BB%AF%B0%EC%B9%AB%CA%D2"
+    },
+    "38": {
+        "name": "档案馆",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=38&type=0&tn=%B5%B5%B0%B8%B9%DD"
+    },
+    "71": {
+        "name": "期刊中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=71&type=0&tn=%C6%DA%BF%AF%D6%D0%D0%C4"
+    },
+    "78": {
+        "name": "广播电视中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=78&type=0&tn=%B9%E3%B2%A5%B5%E7%CA%D3%D6%D0%D0%C4"
+    },
+    "151": {
+        "name": "工程实训中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=151&type=0&tn=%B9%A4%B3%CC%CA%B5%D1%B5%D6%D0%D0%C4"
+    },
+    "188": {
+        "name": "分析测试中心",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=188&type=0&tn=%B7%D6%CE%F6%B2%E2%CA%D4%D6%D0%D0%C4"
+    },
+    "79": {
+        "name": "西大附中",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=79&type=0&tn=%CE%F7%B4%F3%B8%BD%D6%D0"
+    },
+    "80": {
+        "name": "君武小学",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=80&type=0&tn=%BE%FD%CE%E4%D0%A1%D1%A7"
+    },
+    "163": {
+        "name": "教育基金会",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=163&type=0&tn=%BD%CC%D3%FD%BB%F9%BD%F0%BB%E1"
+    },
+    "35": {
+        "name": "资产公司",
+        "target_url": "https://wjxt.gxu.edu.cn/Wjxt_UI/Right.aspx?id=35&type=0&tn=%D7%CA%B2%FA%B9%AB%CB%BE"
+    }
+}
