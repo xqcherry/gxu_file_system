@@ -20,7 +20,7 @@ def get_mapping():
         resp.encoding = 'gbk'
 
         if "login.aspx" in resp.url.lower():
-            print("警告：Cookie 已失效，抓取到的是登录页面！")
+            print("Cookie 已失效，抓取到的是登录页面！")
             return
 
         soup = BeautifulSoup(resp.text, 'html.parser')
@@ -51,7 +51,7 @@ def get_mapping():
         print(f"任务清单已保存至: tasks.json")
 
     except Exception as e:
-        print(f"❌ 发生错误: {e}")
+        print(f"发生错误: {e}")
 
 
 if __name__ == "__main__":
