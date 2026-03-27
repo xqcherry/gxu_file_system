@@ -1,6 +1,6 @@
 import requests
 from bs4 import BeautifulSoup
-from sipder import config
+from spider import config
 
 session = requests.Session()
 session.verify = False
