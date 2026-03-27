@@ -1,7 +1,9 @@
 import requests
+import urllib3
 from bs4 import BeautifulSoup
-from spider import config
+import config
 
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 session = requests.Session()
 session.verify = False
 
@@ -35,4 +37,5 @@ def login():
         print(f"登录异常: {e}")
         return False
 
-
+if __name__ == "__main__":
+    login()

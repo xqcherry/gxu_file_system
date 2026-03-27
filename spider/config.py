@@ -1,8 +1,12 @@
 import os
+from pathlib import Path
 from dotenv import load_dotenv
 
+BASE_DIR = Path(__file__).resolve().parent.parent
+dotenv_path = BASE_DIR / ".env"
 
-load_dotenv()
+
+load_dotenv(dotenv_path=dotenv_path)
 
 # 身份信息
 USERNAME = os.getenv("GXU_USERNAME")
