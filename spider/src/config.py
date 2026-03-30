@@ -6,7 +6,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 dotenv_path = BASE_DIR / ".env"
 load_dotenv(dotenv_path=dotenv_path)
 
-DOWNLOAD_DIR = BASE_DIR / "GXU_Files"
+DOWNLOAD_DIR = BASE_DIR / "gxu_files"
 TASKS_JSON = BASE_DIR / "tasks.json"
 AUTH_FILE = BASE_DIR / "auth_state.json"
 
