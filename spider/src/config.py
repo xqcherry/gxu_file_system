@@ -2,11 +2,12 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 
+ROOT_DIR = Path(__file__).resolve().parents[2]
 BASE_DIR = Path(__file__).resolve().parent.parent
 dotenv_path = BASE_DIR / ".env"
 load_dotenv(dotenv_path=dotenv_path)
 
-DOWNLOAD_DIR = BASE_DIR / "gxu_files"
+DOWNLOAD_DIR = ROOT_DIR / "gxu_files"
 TASKS_JSON = BASE_DIR / "tasks.json"
 AUTH_FILE = BASE_DIR / "auth_state.json"
 
