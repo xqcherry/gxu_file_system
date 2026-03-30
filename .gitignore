@@ -1,6 +1,6 @@
 .venv
 .idea
-.env
+spider/.env
 __pycache__/
 *.log
 auth_state.json
