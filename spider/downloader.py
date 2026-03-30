@@ -1,81 +1,150 @@
-import os, re, time, random
-import urllib3
-from bs4 import BeautifulSoup
-from urllib.parse import urljoin
-
-from spider import config
-from spider.login import session
-
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+import re
+import time
+import random
+from playwright.sync_api import Page, BrowserContext
+import config
+import login
 
 
-def download_file(url, save_path, referer):
-    if os.path.exists(save_path):
-        return True
+def download_attachments(page: Page, doc_dir, fid):
+
+    dl_links = page.query_selector_all(
+        "a[href*='downloadfile.aspx'], "
+        "a[href*='/filezip/uploadfile/'], "
+        "a[href*='download.aspx?fn=']"
+    )
+
+    for idx, dl_link in enumerate(dl_links):
+        try:
+            with page.expect_download(timeout=60000) as download_info:
+                dl_link.click()
+            download = download_info.value
+
+            save_path = doc_dir / f"附件_{idx + 1}_{download.suggested_filename}"
+            download.save_as(str(save_path))
+            print(f"[OK] ID {fid} 附件已保存: {download.suggested_filename}")
+        except Exception:
+            pass
+
+
+def handle_single_item(context: BrowserContext, list_page: Page, index, target_info, current_page):
+
     try:
-        # 使用全局 session 发送请求
-        with session.get(url, headers={'Referer': referer}, stream=True, timeout=30) as r:
-            if r.status_code == 200:
-                with open(save_path, 'wb') as f:
-                    for chunk in r.iter_content(chunk_size=8192):
-                        f.write(chunk)
-                return True
+
+        links = list_page.query_selector_all("a[href*='showfile.aspx?id=']")
+        if index >= len(links): return list_page
+
+        target_link = links[index]
+        href = target_link.get_attribute("href")
+        fid = re.search(r'id=(\d+)', href).group(1)
+
+        cat_path = config.DOWNLOAD_DIR / target_info['name']
+        cat_path.mkdir(parents=True, exist_ok=True)
+
+        doc_dir = cat_path / fid
+        single_html = cat_path / f"{fid}.html"
+        if doc_dir.exists() or single_html.exists():
+            return list_page
+
+        with context.expect_page() as new_page_info:
+            target_link.click()
+        detail_page = new_page_info.value
+        detail_page.wait_for_load_state("networkidle")
+
+        if "系统维护" in detail_page.content() or "登录" in detail_page.title():
+            print(f"[!] 会话失效，正在尝试重新登录并恢复至第 {current_page} 页...")
+            detail_page.close()
+            list_page.close()
+
+            new_list_page = login.login(context)
+            if not new_list_page: return None
+
+            new_list_page.goto(target_info['target_url'])
+            for p_idx in range(2, current_page + 1):
+                new_list_page.locator(f"a:text-is('{p_idx}')").first.click()
+                new_list_page.wait_for_load_state("networkidle")
+                time.sleep(1)
+
+            return None
+
+        dl_links = detail_page.query_selector_all(
+            "a[href*='downloadfile.aspx'], "
+            "a[href*='/filezip/uploadfile/'], "
+            "a[href*='download.aspx?fn=']"
+        )
+        if dl_links:
+            doc_dir.mkdir(parents=True, exist_ok=True)
+            (doc_dir / f"{fid}.html").write_text(detail_page.content(), encoding="utf-8")
+            download_attachments(detail_page, doc_dir, fid)
+            print(f"[Folder] ID {fid} (含附件) 已保存至文件夹")
+        else:
+            single_html.write_text(detail_page.content(), encoding="utf-8")
+            print(f"[File] ID {fid} (无附件) 已存为单 HTML")
+
+
+        detail_page.close()
+        time.sleep(random.uniform(0.8, 1.8))
+        return list_page
+
     except Exception as e:
-        print(f"下载失败: {e}")
-    return False
+        print(f"[ERR] 处理 ID {index} 时异常: {e}")
+        return list_page
 
 
-def process_detail(file_id, folder_path, list_url):
+def run_category_task(context: BrowserContext, list_page: Page, target_info):
 
-    url = f"{config.BASE_URL}showfile.aspx?id={file_id}"
+    print(f"\n任务启动: {target_info['name']}")
 
-    try:
-        resp = session.get(url, headers={'Referer': list_url}, timeout=15)
-        resp.encoding = 'gbk'
+    if list_page.url != target_info['target_url']:
+        list_page.goto(target_info['target_url'])
 
-        if "登录" in resp.text or "过期" in resp.text:
-            return "RELOGIN"
+    current_page = 1
+    while True:
+        try:
+            list_page.wait_for_selector("a[href*='showfile.aspx?id=']", timeout=15000)
+        except:
+            print(f"第 {current_page} 页未发现记录，可能已结束。")
+            break
 
-        soup = BeautifulSoup(resp.text, 'html.parser')
-        title_tag = soup.find('span', id='lblTitle')
-        title_text = title_tag.get_text().strip() if title_tag else f"Doc_{file_id}"
+        items = list_page.query_selector_all("a[href*='showfile.aspx?id=']")
+        count = len(items)
+        print(f"--- 第 {current_page} 页: 发现 {count} 条记录 ---")
 
-        # 路径清理与创建
-        safe_title = re.sub(r'[\\/:*?"<>|]', '_', title_text)[:50]
-        doc_dir = os.path.join(folder_path, f"{safe_title}_{file_id}")
-        os.makedirs(doc_dir, exist_ok=True)
+        i = 0
+        while i < count:
+            result = handle_single_item(context, list_page, i, target_info, current_page)
 
-        # 保存正文 HTML
-        html_path = os.path.join(doc_dir, f"content_{file_id}.html")
-        if not os.path.exists(html_path):
-            with open(html_path, "wb") as f:
-                f.write(resp.content)
-            print(f"已保存正文: {file_id}")
+            if result is None:
+                # 触发了重登，此时 context 里的 list_page 已经变了
+                list_page = context.pages[-1]
+                # 重新获取当前页的 items 数量并重新开始这一页的 i 循环
+                items = list_page.query_selector_all("a[href*='showfile.aspx?id=']")
+                count = len(items)
+                print(f"   [Refreshed] 已恢复会话，重新处理第 {current_page} 页...")
+                continue  # 继续当前页的 i 循环
 
-        # 附件处理
-        links = soup.find_all('a', href=re.compile(r'downloadfile\.aspx|/filezip/uploadfile/'))
-        for idx, link in enumerate(links):
-            file_href = link.get('href')
-            raw_name = link.get('download') or file_href.split('/')[-1]
-            full_url = urljoin(config.DOMAIN, file_href)
-            save_path = os.path.join(doc_dir, f"附件_{idx + 1}_{raw_name}")
+            list_page = result
+            i += 1
 
-            if download_file(full_url, save_path, url):
-                print(f"  [OK] 附件: {raw_name}")
+        next_page = current_page + 1
+        next_btn = list_page.locator(f"a:text-is('{next_page}')").first
 
-            time.sleep(random.uniform(0.5, 1.0))
+        if next_btn.count() > 0:
+            old_mark = list_page.query_selector("a[href*='showfile.aspx?id=']").inner_text()
+            print(f"   >>> 正在跳转至第 {next_page} 页...")
+            next_btn.click()
 
-        return "SUCCESS"
-    except Exception as e:
-        print(f"[ERR] {file_id}: {e}")
-        return "ERROR"
+            try:
 
-
-def fetch_list_page(list_url, post_data=None):
-    if post_data:
-        resp = session.post(list_url, data=post_data, headers=config.HEADERS)
-    else:
-        resp = session.get(list_url, headers=config.HEADERS)
-    resp.encoding = 'gbk'
-    return resp
-
+                list_page.wait_for_function(
+                    f"(t) => document.querySelector('a[href*=\"showfile.aspx?id=\"]').innerText !== t",
+                    arg=old_mark, timeout=10000
+                )
+                current_page = next_page
+                time.sleep(2)
+            except:
+                print("翻页后页面未刷新内容，停止爬取。")
+                break
+        else:
+            print(f"分类 [{target_info['name']}] 处理完毕。")
+            break

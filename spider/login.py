@@ -1,41 +1,24 @@
-import requests
-import urllib3
-from bs4 import BeautifulSoup
+from playwright.sync_api import BrowserContext
 import config
 
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
-session = requests.Session()
-session.verify = False
 
-def login():
-    print(f"尝试登录用户: {config.USERNAME} ...")
+def login(context: BrowserContext):
+
+    page = context.new_page()
+    print(f"[Auth] 正在登录系统...")
 
     try:
-        res = session.get(
-            config.DOMAIN,
-            headers=config.HEADERS,
-            timeout=15,
-        )
-        soup = BeautifulSoup(res.text, "html.parser")
+        page.goto(f"{config.DOMAIN}/default.aspx")
+        page.fill("#userIdCard", config.USER_ID)
+        page.fill("#userPwd", config.USER_PWD)
 
-        data = {
-            '__VIEWSTATE': soup.find('input', id='__VIEWSTATE')['value'],
-            '__VIEWSTATEGENERATOR': soup.find('input', id='__VIEWSTATEGENERATOR')['value']
-                                    if soup.find('input',id='__VIEWSTATEGENERATOR') else '',
-            'userIdCard': config.USERNAME,
-            'userPwd': config.PASSWORD,
-            'loginsubmit': '登录'
-        }
+        # 点击并等待 URL 跳转到主界面
+        with page.expect_navigation(url="**/Wjxt_UI/**", timeout=config.TIMEOUT):
+            page.click("#loginsubmit")
 
-        res_login = session.post(config.DOMAIN, data=data, headers=config.HEADERS)
-        if "userIdCard" not in res_login.text:
-            print("登录成功！")
-            return True
-        return False
-
+        print("登录成功")
+        context.storage_state(path=str(config.AUTH_FILE))
+        return page
     except Exception as e:
-        print(f"登录异常: {e}")
-        return False
-
-if __name__ == "__main__":
-    login()
+        print(f"登录失败: {e}")
+        return None
