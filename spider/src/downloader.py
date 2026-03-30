@@ -2,7 +2,7 @@ import re
 import time
 import random
 from playwright.sync_api import Page, BrowserContext
-import config
+from spider.src import config
 import login
 
 

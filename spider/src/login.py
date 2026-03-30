@@ -1,5 +1,5 @@
 from playwright.sync_api import BrowserContext
-import config
+from spider.src import config
 
 
 def login(context: BrowserContext):

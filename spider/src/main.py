@@ -1,9 +1,9 @@
 import json
 from playwright.sync_api import sync_playwright
-import config
+from spider.src import config
 
-from login import login
-from downloader import run_category_task
+from spider.src.login import login
+from spider.src.downloader import run_category_task
 
 
 def main():
