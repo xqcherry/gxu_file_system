@@ -5,3 +5,4 @@ __pycache__/
 *.log
 auth_state.json
 GXU_Files
+docker/psql/data/
